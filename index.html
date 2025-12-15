@@ -1,0 +1,127 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/src/style.css" rel="stylesheet">
+  <title>FOODWAGON</title>
+  <link rel="icon" href="./images/burger_877951.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- navbar -->
+  <nav class="w-full flex justify-evenly py-3 px-auto ">
+
+    <!-- logo -->
+    <a href="#">
+      <img src="./images/Logo.png" alt="">
+    </a>
+
+    <!-- location -->
+    <div class="flex space-x-2 items-center ">
+      <h2 class="text-xl font-extrabold">Deliver to :</h2>
+      <i class="fa-solid fa-location-crosshairs text-yellow-500 "></i>
+      <h2>Current Location </h2>
+      <span class="font-bold">Jwalapur , Uttarakhand</span>
+    </div>
+
+    <!-- Login button -->
+    <div class="flex items-center gap-8 ">
+      <!-- Search -->
+      <div class="flex items-center gap-2 cursor-pointer">
+        <i class="fa-solid fa-magnifying-glass text-yellow-500"></i>
+        <h2 class="font-bold">Search Food</h2>
+      </div>
+      <!-- Login -->
+      <button class="text-xl text-yellow-500 rounded p-2 shadow-lg shadow-yellow-200 cursor-pointer"><i
+          class="fa-solid fa-user"></i>Login</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section>
+    <div class="bg-yellow-300 w-full h-[500px] relative flex items-center px-32 ">
+
+      <!-- Left Section -->
+      <div class="max-w-[650px]">
+        <h1 class="text-white text-[72px] sm:tex-3xl font-bold leading-tight">
+          Are you starving?
+        </h1>
+
+        <p class="text-lg mt-3 text-black/80">
+          Within a few clicks, find meals that are accessible near you
+        </p>
+
+        <!-- Search Box -->
+        <div class="bg-white rounded-2xl p-6 mt-6 shadow-lg">
+
+          <!-- Buttons -->
+          <div class="flex gap-4 mb-4">
+            <button class="bg-emerald-100 text-orange-600 px-4 py-2 rounded-lg font-semibold cursor-pointer">
+              <i class="fa-solid fa-motorcycle mr-1"></i> Delivery
+            </button>
+
+            <button class="text-gray-500 px-4 py-2 cursor-pointer">
+              <i class="fa-solid fa-bag-shopping mr-1"></i> Pickup
+            </button>
+          </div>
+
+          <hr class="opacity-10 mb-4">
+
+          <div class="flex gap-3">
+            <input type="text" placeholder="Enter Your Address"
+              class="flex-1 bg-emerald-100 px-4 py-3 rounded-xl text-gray-500" />
+
+            <button class="bg-[#F65900] text-white px-6 rounded-xl font-semibold cursor-pointer
+            ">
+              <i class="fa-solid fa-magnifying-glass mr-1"></i> Find Food
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <img src="./images/Image Base.png" class="absolute bottom-0 right-32 h-[380px]" alt="" />
+
+    </div>
+  </section>
+
+<!-- Offers -->
+<section class="grid grid-cols-2 bg-white  ">
+  <!-- Card -->
+  <div class=" max-w-[250px] rounded-lg overflow-hidden relative shadow-lg ml-10">
+
+    <!-- Image -->
+    <img 
+      src="./images/Offer1.png" 
+      alt="" 
+      class="w-full h-[200px] object-cover rounded-2xl relative"
+    >
+
+    <!-- Discount Badge -->
+    <div class="absolute bg-yellow-500 px-4 py-3 rounded-tr-2xl rounded-bl-2xl flex items-center gap-1 z-3 bottom-12 left-0">
+      <h2 class="text-white text-3xl font-bold">15</h2>
+      <div class="flex flex-col leading-none">
+        <span class="text-white font-bold text-sm">%</span>
+        <span class="text-white font-bold text-sm">off</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-5">
+      <h3 class="mt-5">Greys Vage</h3>
+      <h3>6 Days Remaining</h3>
+    </div>
+  </div>
+  
+</section>
+
+
+
+
+
+</body>
+
+</html>
